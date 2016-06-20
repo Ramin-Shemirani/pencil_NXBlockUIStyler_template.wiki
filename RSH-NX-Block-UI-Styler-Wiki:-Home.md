@@ -1,5 +1,3 @@
-Welcome to the pencil_NXBlockUIStyler_template wiki!
-
 ## Load collection
 To use this collection with pencil, it needs to be loaded.<br>
 1. Open the Menu<br>

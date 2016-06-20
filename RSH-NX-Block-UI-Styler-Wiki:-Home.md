@@ -4,6 +4,9 @@ To use this collection with pencil, it needs to be loaded.<br>
 2. Load Stencil Directory<br>
    = >Tools > **Load Developer Stencil Directory...**
 
+## UI Sample created with pencil using the collection:
+![rsh_pencil_nxblockuistyler_stencil_collection_sample](https://cloud.githubusercontent.com/assets/20040078/16193591/6609b008-36f0-11e6-8e69-31c41a1933c9.jpg)
+
 ## Base64 and Definition.xml
 Pencil uses a definition.xml file to store information about the collection.
 The preview picture paths are defined within the xml-code.

@@ -19,5 +19,5 @@ commandline tool:
 http://www.fourmilab.ch/
 
 Warning:
-The virual memory and special characters limit the clipboard size and therefore the bytesize of the picture that is beeing converted.
+The virtual memory and special characters limit the clipboard size and therefore the bytesize of the picture that is beeing converted.
 
